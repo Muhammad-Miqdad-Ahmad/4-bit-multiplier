@@ -1,0 +1,16 @@
+# Compiled / simulation artifacts
+*.out
+*.vcd
+*.vvp
+
+# Multisim auto-backups
+*.ms14 (Security copy)
+*~
+
+# Office temp lock files
+~$*
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
